@@ -1,24 +1,15 @@
-# my-collection
+# 📦 MyCollection - Gerenciador de Inventário
 
-## Project setup
-```
-npm install
-```
+Projeto acadêmico desenvolvido para a disciplina de Tecnologia de Desenvolvimento de Sistemas (Ciência da Computação - UNIOESTE).
 
-### Compiles and hot-reloads for development
-```
-npm run serve
-```
+## 🚀 Tecnologias
+- **Vue.js 3** (Composition API)
+- **Bootstrap 5** (Interface Responsiva)
+- **Webpack** (Module Bundler)
+- **LocalStorage** (Persistência de dados)
 
-### Compiles and minifies for production
-```
-npm run build
-```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
+## 🛠️ Como rodar o projeto
+1. Clone o repositório
+2. Execute `npm install`
+3. Execute `npm run serve`
+4. Abra `http://localhost:8080`
